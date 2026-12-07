@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.deadline-countdown" path="/org/gnome/shell/extensions/deadline-countdown/">
+    <key name="timers-json" type="s">
+      <default>'[{"id":"default-1","title":"Project Deadline","showTitle":false,"enabled":true,"targetDate":"2026-12-16 09:00","unit":"d","color":"#38BDF8","position":"right","warningHours":24,"usePercentWarning":false,"createdAt":"2026-11-16 00:00"}]'</default>
+      <summary>Serialized JSON array of deadline countdown timer configurations</summary>
+      <description>
+        Stores an array of timer objects. Each timer includes id, title, showTitle,
+        enabled, targetDate (YYYY-MM-DD HH:MM), unit (h/d/m), color (#RRGGBB),
+        position (left/center/right), warningHours, usePercentWarning, and createdAt.
+      </description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,16 @@
+{
+  "uuid": "deadline-countdown@getowa.xyz",
+  "name": "Deadline Countdown",
+  "description": "Renders one or more persistent, customizable deadline countdown indicators directly inside the GNOME top bar with dynamic status emojis, custom colors, unit switching (hours/days/months), and panel box placement.",
+  "version": 1,
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.deadline-countdown",
+  "url": "https://getowa.xyz"
+}
